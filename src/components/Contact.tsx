@@ -7,7 +7,6 @@ import {
   Copy,
   Check,
   ArrowUp,
-  RotateCcw,
   Sparkles,
   Send,
   MessageSquare,
@@ -18,11 +17,7 @@ import {
   ArrowRight,
 } from 'lucide-react';
 
-interface ContactProps {
-  onReplay: () => void;
-}
-
-export default function Contact({ onReplay }: ContactProps) {
+export default function Contact() {
   const [copied, setCopied] = useState(false);
   const [activeSubject, setActiveSubject] = useState('Full Stack Engineering Role');
 
@@ -422,16 +417,6 @@ export default function Contact({ onReplay }: ContactProps) {
           >
             <ArrowUp className="w-3.5 h-3.5" />
             <span>Top</span>
-          </button>
-          <span className="text-cream/30">|</span>
-          <button
-            type="button"
-            onClick={onReplay}
-            className="underline underline-offset-4 hover:text-lilac transition-colors cursor-pointer flex items-center gap-1.5 text-xs"
-            aria-label="Replay landing page"
-          >
-            <RotateCcw className="w-3.5 h-3.5" />
-            <span>Replay</span>
           </button>
         </div>
       </footer>
